@@ -1,10 +1,21 @@
+
 # 🛡️ OWASP Juice Shop – CTF Challenge Solving
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/DEPI-Graduation%20Project-blue?style=for-the-badge](https://img.shields.io/badge/DEPI-Graduation%20Project-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Domain-Web%20Application%20Security-red?style=for-the-badge](https://img.shields.io/badge/Domain-Web%20Application%20Security-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Platform-OWASP%20Juice%20Shop-orange?style=for-the-badge](https://img.shields.io/badge/Platform-OWASP%20Juice%20Shop-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Environment-Kali%20Linux-black?style=for-the-badge](https://img.shields.io/badge/Environment-Kali%20Linux-black?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/DEPI-Graduation%20Project-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-Web%20Application%20Security-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Platform-OWASP%20Juice%20Shop-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Environment-Kali%20Linux-black?style=for-the-badge" />
+</p>
 
-\<p align="center">   \<strong>A Practical Web Application Penetration Testing & CTF Challenge-Solving Project\</strong> \</p>
+<p align="center">
+  <strong>A Practical Web Application Penetration Testing & CTF Challenge-Solving Project</strong>
+</p>
 
-\<p align="center">   Developed as a Cybersecurity Graduation Project under the   \<strong>Digital Egypt Pioneers Initiative (DEPI)\</strong>. \</p>
+<p align="center">
+  Developed as a Cybersecurity Graduation Project under the
+  <strong>Digital Egypt Pioneers Initiative (DEPI)</strong>.
+</p>
 
 ---
 
