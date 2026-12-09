@@ -780,6 +780,15 @@ We also acknowledge the OWASP community for developing and maintaining OWASP Jui
 
 ---
 
-\<p align="center">   \<strong>OWASP Juice Shop – CTF Challenge Solving\</strong>   \<br/>   Cybersecurity | Web Application Penetration Testing   \<br/>   Digital Egypt Pioneers Initiative (DEPI) \</p>
 
-\<p align="center">   \<em>Learn • Investigate • Test • Verify • Document\</em> \</p>
+<p align="center">
+  <strong>OWASP Juice Shop – CTF Challenge Solving</strong>
+  <br/>
+  Cybersecurity | Web Application Penetration Testing
+  <br/>
+  Digital Egypt Pioneers Initiative (DEPI)
+</p>
+
+<p align="center">
+  <em>Learn • Investigate • Test • Verify • Document</em>
+</p>
