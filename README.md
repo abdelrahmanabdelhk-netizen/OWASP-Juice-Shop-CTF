@@ -1,18 +1,34 @@
 
+<h1 align="center">🛡️ OWASP Juice Shop – CTF Challenge Solving</h1>
+
 <p align="center">
-  <a href="https://depi.gov.eg/" target="_blank">
+  <strong>A Team-Based Cybersecurity Graduation Project – DEPI</strong>
+</p>
+
+<p align="center">
+  Web Application Security | Penetration Testing | CTF Challenges
+</p>
+
+<p align="center">
+  <a href="https://depi.gov.eg/">
     <img src="https://img.shields.io/badge/DEPI-Graduation%20Project-blue?style=for-the-badge" alt="DEPI"/>
   </a>
-  <a href="https://owasp.org/www-project-juice-shop/" target="_blank">
+  <a href="https://owasp.org/www-project-juice-shop/">
     <img src="https://img.shields.io/badge/OWASP-Juice%20Shop-orange?style=for-the-badge" alt="OWASP Juice Shop"/>
   </a>
-  <a href="https://www.kali.org/" target="_blank">
+  <a href="https://www.kali.org/">
     <img src="https://img.shields.io/badge/Environment-Kali%20Linux-black?style=for-the-badge" alt="Kali Linux"/>
   </a>
   <a href="https://github.com/abdelrahmanabdelhk-netizen/OWASP-Juice-Shop-CTF">
     <img src="https://img.shields.io/badge/Source-GitHub-black?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
+
+<p align="center">
+  <em>Learn • Investigate • Test • Verify • Document</em>
+</p>
+
+---
 
 ---
 
